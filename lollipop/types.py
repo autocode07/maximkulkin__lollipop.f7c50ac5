@@ -51,7 +51,8 @@ class ValidatorCollection(object):
                             for validator in validators]
 
     def append(self, validator):
-        self._validators.append(make_context_aware(validator, 1))
+        """TODO: Implement this function"""
+        pass
 
     def insert(self, idx, validator):
         self._validators.insert(idx, make_context_aware(validator, 1))
