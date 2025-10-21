@@ -1435,8 +1435,9 @@ class DumpOnly(Modifier):
     def load(self, data, *args, **kwargs):
         return MISSING
 
-    def dump(self, data, *args, **kwargs):
-        return self.inner_type.dump(data, *args, **kwargs)
+    def dump(self, data):
+        """TODO: Implement this function"""
+        pass
 
 
 class Transform(Modifier):
